@@ -1,0 +1,123 @@
+
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #d63384;
+}
+
+p {
+    font-size: 20px;
+    color: #444;
+}
+
+img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+button {
+    background-color: #ff4d88;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #d63384;
+}
+
+
+
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #d63384;
+    font-size: 32px;
+}
+
+p {
+    font-size: 20px;
+    color: #444;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 15px;
+}
+
+button {
+    background-color: #ff4d88;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px;
+}
+
+/* Mobile phone styling */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 14px 20px;
+    }
+}
